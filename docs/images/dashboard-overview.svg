@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="795" viewBox="0 0 1200 795" role="img" aria-label="Static GridWatch MISO overview from EIA historical data">
+<rect width="1200" height="795" rx="20" fill="#0b1926"/>
+<rect x="30" y="24" width="40" height="40" rx="10" fill="#66e2bd" stroke="#66e2bd"/>
+<text x="42" y="54" font-family="Arial,sans-serif" font-size="30" font-weight="800" fill="#06251d">ϟ</text>
+<text x="83" y="41" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#e9f5fa">GRIDWATCH</text>
+<text x="83" y="57" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#9eb4c6">ENERGY INTELLIGENCE</text>
+<text x="30" y="110" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#66e2bd">U.S. ELECTRICITY  /  HISTORICAL ANALYSIS</text>
+<text x="30" y="160" font-family="Arial,sans-serif" font-size="45" font-weight="700" fill="#e9f5fa">Power in perspective.</text>
+<text x="30" y="190" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#9eb4c6">Midcontinent ISO (MISO)  •  180 complete UTC days  •  Jan 2 – Jun 30, 2026</text>
+<rect x="30" y="215" width="273" height="110" rx="10" fill="#142532" stroke="#263b49"/>
+<text x="44" y="241" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#9eb4c6">ELECTRICITY DEMAND</text>
+<text x="44" y="282" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#66e2bd">321.54 TWh</text>
+<text x="44" y="305" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#9eb4c6">Adjusted hourly demand</text>
+<rect x="319" y="215" width="273" height="110" rx="10" fill="#142532" stroke="#263b49"/>
+<text x="333" y="241" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#9eb4c6">PEAK DEMAND</text>
+<text x="333" y="282" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#66e2bd">121.5 GW</text>
+<text x="333" y="305" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#9eb4c6">Highest hourly load</text>
+<rect x="608" y="215" width="273" height="110" rx="10" fill="#142532" stroke="#263b49"/>
+<text x="622" y="241" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#9eb4c6">RENEWABLE OUTPUT SHARE</text>
+<text x="622" y="282" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#66e2bd">25.6%</text>
+<text x="622" y="305" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#9eb4c6">Reported renewable generation</text>
+<rect x="897" y="215" width="273" height="110" rx="10" fill="#142532" stroke="#263b49"/>
+<text x="911" y="241" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#9eb4c6">DAY-AHEAD FORECAST WAPE</text>
+<text x="911" y="282" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#66e2bd">2.7%</text>
+<text x="911" y="305" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#9eb4c6">Valid scored hours</text>
+<rect x="30" y="345" width="1140" height="236" rx="10" fill="#142532" stroke="#263b49"/>
+<text x="50" y="372" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#66e2bd">01  /  LOAD PROFILE</text>
+<text x="50" y="398" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#e9f5fa">Daily electricity demand</text>
+<path d="M85 546.0H1140" stroke="#263b49"/>
+<text x="48" y="550.0" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#9eb4c6">0</text>
+<path d="M85 507.0H1140" stroke="#263b49"/>
+<text x="48" y="511.0" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#9eb4c6">908</text>
+<path d="M85 468.0H1140" stroke="#263b49"/>
+<text x="48" y="472.0" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#9eb4c6">1815</text>
+<path d="M85 429.0H1140" stroke="#263b49"/>
+<text x="48" y="433.0" font-family="Arial,sans-serif" font-size="10" font-weight="400" fill="#9eb4c6">2723</text>
+<polyline points="85.00,469.21 90.89,469.13 96.79,470.45 102.68,468.62 108.58,470.56 114.47,471.27 120.36,471.21 126.26,472.76 132.15,473.64 138.04,470.81 143.94,465.82 149.83,466.94 155.73,468.12 161.62,460.71 167.51,461.61 173.41,465.49 179.30,459.99 185.20,456.86 191.09,454.86 196.98,461.25 202.88,462.21 208.77,456.95 214.66,453.13 220.56,454.18 226.45,448.82 232.35,449.18 238.24,452.14 244.13,453.91 250.03,455.16 255.92,453.99 261.82,454.46 267.71,457.45 273.60,462.12 279.50,462.19 285.39,458.69 291.28,463.52 297.18,468.05 303.07,468.68 308.97,467.46 314.86,470.49 320.75,470.15 326.65,468.96 332.54,470.70 338.44,475.75 344.33,478.75 350.22,474.63 356.12,472.96 362.01,474.36 367.91,472.92 373.80,470.69 379.69,470.74 385.59,470.38 391.48,462.37 397.37,461.03 403.27,467.91 409.16,469.93 415.06,472.54 420.95,476.28 426.84,475.76 432.74,470.29 438.63,470.01 444.53,471.58 450.42,471.79 456.31,472.63 462.21,476.19 468.10,479.78 473.99,476.73 479.89,473.76 485.78,472.15 491.68,472.44 497.57,473.35 503.46,476.41 509.36,477.91 515.25,470.16 521.15,462.36 527.04,467.10 532.93,474.08 538.83,476.91 544.72,479.37 550.61,479.23 556.51,475.03 562.40,473.49 568.30,474.56 574.19,473.60 580.08,473.17 585.98,477.02 591.87,480.63 597.77,476.61 603.66,473.20 609.55,473.06 615.45,471.60 621.34,474.36 627.23,476.96 633.13,481.31 639.02,477.97 644.92,474.55 650.81,474.88 656.70,475.77 662.60,475.41 668.49,478.89 674.39,479.88 680.28,473.31 686.17,470.19 692.07,470.79 697.96,472.29 703.85,471.62 709.75,477.10 715.64,481.97 721.54,477.61 727.43,476.69 733.32,474.84 739.22,472.04 745.11,472.94 751.01,478.39 756.90,479.39 762.79,472.45 768.69,472.20 774.58,473.57 780.47,475.12 786.37,477.25 792.26,481.27 798.16,482.90 804.05,477.47 809.94,475.48 815.84,474.25 821.73,475.29 827.63,476.49 833.52,480.39 839.41,481.40 845.31,476.88 851.20,474.55 857.09,474.22 862.99,473.76 868.88,472.75 874.78,473.50 880.67,472.92 886.56,465.24 892.46,464.79 898.35,471.31 904.25,473.93 910.14,473.48 916.03,477.94 921.93,478.87 927.82,475.82 933.72,466.94 939.61,462.29 945.50,462.85 951.40,464.31 957.29,467.66 963.18,471.32 969.08,464.82 974.97,464.47 980.87,466.05 986.76,463.50 992.65,461.49 998.55,462.15 1004.44,462.45 1010.34,458.70 1016.23,453.01 1022.12,448.49 1028.02,452.24 1033.91,457.94 1039.80,463.34 1045.70,467.61 1051.59,468.52 1057.49,467.73 1063.38,466.04 1069.27,464.46 1075.17,465.22 1081.06,470.21 1086.96,471.69 1092.85,466.62 1098.74,464.19 1104.64,462.99 1110.53,461.29 1116.42,462.03 1122.32,464.38 1128.21,460.77 1134.11,446.80 1140.00,439.64" fill="none" stroke="#66e2bd" stroke-width="2.5"/>
+<text x="85.0" y="568" font-family="Arial,sans-serif" font-size="11" font-weight="400" fill="#9eb4c6">01-02</text>
+<text x="340.16759776536315" y="568" font-family="Arial,sans-serif" font-size="11" font-weight="400" fill="#9eb4c6">02-16</text>
+<text x="595.3351955307263" y="568" font-family="Arial,sans-serif" font-size="11" font-weight="400" fill="#9eb4c6">04-02</text>
+<text x="850.5027932960894" y="568" font-family="Arial,sans-serif" font-size="11" font-weight="400" fill="#9eb4c6">05-17</text>
+<text x="1100.0" y="568" font-family="Arial,sans-serif" font-size="11" font-weight="400" fill="#9eb4c6">06-30</text>
+<rect x="30" y="601" width="556" height="160" rx="10" fill="#142532" stroke="#263b49"/>
+<rect x="604" y="601" width="566" height="160" rx="10" fill="#142532" stroke="#263b49"/>
+<text x="50" y="628" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#66e2bd">02  /  GENERATION MIX</text>
+<text x="624" y="628" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#66e2bd">03  /  FORECAST BASELINE</text>
+<rect x="50" y="649" width="185.26462723999177" height="23" rx="0" fill="#f2c976" stroke="#f2c976"/>
+<rect x="235.26462723999177" y="649" width="125.40159047830592" height="23" rx="0" fill="#8494a4" stroke="#8494a4"/>
+<rect x="360.6662177182977" y="649" width="91.29455067022472" height="23" rx="0" fill="#66e2bd" stroke="#66e2bd"/>
+<rect x="451.9607683885224" y="649" width="72.42547652213095" height="23" rx="0" fill="#b6a4f9" stroke="#b6a4f9"/>
+<rect x="524.3862449106533" y="649" width="33.3121280389843" height="23" rx="0" fill="#f8a85a" stroke="#f8a85a"/>
+<rect x="557.6983729496376" y="649" width="8.301627050362345" height="23" rx="0" fill="#6ba9fd" stroke="#6ba9fd"/>
+<rect x="50" y="691" width="10" height="10" rx="2" fill="#f2c976" stroke="#f2c976"/>
+<text x="65" y="701" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#9eb4c6">Gas</text>
+<rect x="225" y="691" width="10" height="10" rx="2" fill="#8494a4" stroke="#8494a4"/>
+<text x="240" y="701" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#9eb4c6">Coal</text>
+<rect x="400" y="691" width="10" height="10" rx="2" fill="#66e2bd" stroke="#66e2bd"/>
+<text x="415" y="701" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#9eb4c6">Wind</text>
+<rect x="50" y="721" width="10" height="10" rx="2" fill="#b6a4f9" stroke="#b6a4f9"/>
+<text x="65" y="731" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#9eb4c6">Nuclear</text>
+<rect x="225" y="721" width="10" height="10" rx="2" fill="#f8a85a" stroke="#f8a85a"/>
+<text x="240" y="731" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#9eb4c6">Solar</text>
+<rect x="400" y="721" width="10" height="10" rx="2" fill="#6ba9fd" stroke="#6ba9fd"/>
+<text x="415" y="731" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#9eb4c6">Hydro</text>
+<text x="624" y="671" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#e9f5fa">EIA day-ahead</text>
+<rect x="760" y="656" width="302" height="18" rx="10" fill="#263b49" stroke="#263b49"/>
+<rect x="760" y="656" width="197.55779571347068" height="18" rx="10" fill="#66e2bd" stroke="#66e2bd"/>
+<text x="1076" y="671" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#e9f5fa">2.69%</text>
+<text x="624" y="715" font-family="Arial,sans-serif" font-size="12" font-weight="400" fill="#e9f5fa">Prior-day baseline</text>
+<rect x="760" y="700" width="302" height="18" rx="10" fill="#263b49" stroke="#263b49"/>
+<rect x="760" y="700" width="302.0" height="18" rx="10" fill="#6ba9fd" stroke="#6ba9fd"/>
+<text x="1076" y="715" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#e9f5fa">4.11%</text>
+<text x="30" y="781" font-family="Arial,sans-serif" font-size="11" font-weight="400" fill="#9eb4c6">Source-derived static overview · EIA Form 930 · Not a live grid monitor or UI screenshot</text>
+</svg>

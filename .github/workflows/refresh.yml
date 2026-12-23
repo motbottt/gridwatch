@@ -1,0 +1,36 @@
+name: Refresh EIA snapshot (manual)
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: Official EIA-930 balance CSV URL
+        required: true
+        default: https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2026_Jan_Jun.csv
+      start:
+        description: First complete UTC day (YYYY-MM-DD)
+        required: true
+        default: '2026-01-02'
+      end:
+        description: Excluded UTC boundary (YYYY-MM-DD)
+        required: true
+        default: '2026-07-01'
+permissions:
+  contents: read
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - run: python -m gridwatch.pipeline --source "$SOURCE" --start "$START" --end "$END"
+        env:
+          SOURCE: ${{ inputs.source }}
+          START: ${{ inputs.start }}
+          END: ${{ inputs.end }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gridwatch-refreshed-snapshot
+          path: docs/data/snapshot.json
